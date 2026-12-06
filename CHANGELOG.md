@@ -7,6 +7,7 @@
 ### Added
 
 ### Changed
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
@@ -14,9 +15,17 @@
 
 ### Fixed
 
-- Declare the localized settings display name in the plugin descriptor to avoid a `PluginException` when opening Settings or searching actions.
-
 ### Security
+
+## [6.2.0] - 2026-12-06
+
+### Changed
+
+- Upgrading IntelliJ from 2026.2.4 to 2026.3
+
+### Fixed
+
+- Declare the localized settings display name in the plugin descriptor to avoid a `PluginException` when opening Settings or searching actions.
 
 ## [6.1.5] - 2026-10-30
 
@@ -576,7 +585,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.5...HEAD
+[Unreleased]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.2.0...HEAD
+[6.2.0]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.5...v6.2.0
 [6.1.5]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.4...v6.1.5
 [6.1.4]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.3...v6.1.4
 [6.1.3]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.2...v6.1.3
