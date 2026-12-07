@@ -7,8 +7,6 @@
 ### Added
 
 ### Changed
-- Upgrading IntelliJ from 2026.3.0.1 to 2026.3.1
-- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ### Deprecated
 
@@ -17,6 +15,13 @@
 ### Fixed
 
 ### Security
+
+## [6.2.1] - 2026-12-07
+
+### Changed
+
+- Upgrading IntelliJ from 2026.3.0.1 to 2026.3.1
+- Upgrading IntelliJ from 2026.3 to 2026.3.0.1
 
 ## [6.2.0] - 2026-12-06
 
@@ -586,7 +591,8 @@
 
 - Initial release.
 
-[Unreleased]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.2.0...HEAD
+[Unreleased]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.2.1...HEAD
+[6.2.1]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.2.0...v6.2.1
 [6.2.0]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.5...v6.2.0
 [6.1.5]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.4...v6.1.5
 [6.1.4]: https://github.com/ChrisCarini/environment-variable-settings-summary-intellij-plugin/compare/v6.1.3...v6.1.4
